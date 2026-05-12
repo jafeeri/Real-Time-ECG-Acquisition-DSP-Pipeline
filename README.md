@@ -57,7 +57,7 @@ Software: pure **Python 3** with `numpy`, `scipy`, `pyqtgraph`, `PyQt5`,
 ### 1. Clone
 
 ```bash
-git clone https://github.com/<jafeeri>/ecg-dsp-mini-project.git
+git clone https://github.com/jafeeri/ecg-dsp-mini-project.git
 cd ecg-dsp-mini-project
 ```
 

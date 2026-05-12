@@ -1,0 +1,72 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.python-version
+
+# --- Virtual environments -------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Editors / IDEs -------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.spyderproject
+.spyproject
+
+# --- OS metadata ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build / packaging ----------------------------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# --- Jupyter --------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Cached PhysioNet datasets (auto-downloaded by wfdb on first run) -----
+# Reviewers can regenerate these by running the analysis scripts.
+# Keeps the repo small and avoids redistributing dataset contents.
+data/mitdb/
+data/ptbdb/
+data/*.dat
+data/*.hea
+data/*.atr
+
+# --- Generated analysis output (regeneratable) ----------------------------
+# Uncomment the next line if you DO NOT want to ship the PNG plots.
+# Leaving them in lets reviewers see results without running the code.
+# results/
+
+# --- Personal ECG recordings (privacy) ------------------------------------
+# Comment out if you want to ship example recordings for demo.
+# By default we keep one representative CSV for reproducibility, but
+# everything else is gitignored.
+recordings/*.csv
+recordings/*.png
+!recordings/example.csv
+
+# --- Logs -----------------------------------------------------------------
+*.log
+
+# --- Local environment files ----------------------------------------------
+.env
+.env.local
+
+# --- Arduino build artifacts ----------------------------------------------
+arduino/**/build/
+*.ino.bin
+*.ino.elf
+*.ino.hex
+*.ino.map

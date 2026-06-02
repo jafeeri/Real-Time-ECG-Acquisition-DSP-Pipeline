@@ -1,4 +1,4 @@
-# Real-Time ECG Acquisition & DSP Pipeline (Python)
+# Real-Time ECG Acquisition and DSP Pipeline (Python)
 
 End-to-end electrocardiogram (ECG) acquisition, processing, and analysis
 system built for the **EE-330 Digital Signal Processing** mini-project at
@@ -240,7 +240,7 @@ repository (see `.gitignore`).
 
 ---
 
-## License
+## License 
 
 This project is released for educational use only. No warranty
 implied. The ECG analysis here is not a medical device and must not
